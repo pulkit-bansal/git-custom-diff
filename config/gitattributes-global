@@ -1,0 +1,6 @@
+# Template for ~/.gitattributes_global
+# Activates the textconv drivers registered via:
+#   git config --global diff.<ext>.textconv ~/bin/<ext>-to-text.sh
+
+*.pdf  diff=pdf
+*.docx diff=docx
